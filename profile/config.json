@@ -1,0 +1,119 @@
+{
+  "username": "QTwanz",
+  "name": "QTwanz",
+  "role": "Impact - Driven Developer",
+  "location": "Phú Thọ, Việt Nam",
+  "photo": {
+    "path": "profile/avatar.jbg.jpg",
+    "crop": {
+      "left": 0.14,
+      "top": 0.18,
+      "width": 0.78,
+      "height": 0.64
+    },
+    "invertBackground": true,
+    "backgroundThreshold": 0.42
+  },
+  "about": [
+    {
+      "message": "build: an AI agent skill for work",
+      "date": "2026-12"
+    },
+    {
+      "message": "learn: exploring new coding concepts",
+      "date": "2025-08"
+    },
+    {
+      "message": "launched this GitHub profile",
+      "date": "2024-03"
+    },
+    {
+      "message": "init: 2023",
+      "date": "2023-01"
+    }
+  ],
+  "stack": [
+    "Rust",
+    "Python",
+    "JavaScript",
+    "Java",
+    "Flutter",
+    "Node.js",
+    "SQL Server",
+    "Prisma",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "projects": [
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "An open-source IDE that lets you run multiple AI coding agents (such as Claude Code and Codex) in parallel inside isolated git worktrees and review diffs directly from your desktop or phone.",
+      "language": "TypeScript",
+      "tags": ["ai-agents", "multi-agent", "ide"]
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "A fully local, open-source AI voice studio alternative to ElevenLabs supporting voice cloning, voice design, video dubbing, transcription, and audiobook creation across 646 languages.",
+      "language": "Python",
+      "tags": ["voice-cloning", "local-first", "ai-audio"]
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "A motion design skill set that enables AI coding agents to script, animate, cut to music, and export product launch or demo videos along with editable source code.",
+      "language": "TypeScript",
+      "tags": ["motion-design", "agent-skill", "remotion"]
+    },
+    {
+      "name": "storytold/photocraft",
+      "url": "https://github.com/storytold/photocraft",
+      "description": "An open-source image editor rebuilt from scratch with AI as a clean-room alternative to Adobe Photoshop, supporting layers, masks, adjustment layers, brushes, real PSD files, and both desktop and WebAssembly browser platforms.",
+      "language": "Rust",
+      "tags": ["photo-editing", "rust", "image-editor"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@quoctwanz",
+      "url": "https://www.instagram.com/quoctwanz/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "QTwanz-08",
+      "url": "https://github.com/QTwanz-08",
+      "icon": "github"
+    },
+    {
+      "label": "TikTok",
+      "handle": "@quoctwanz",
+      "url": "https://www.tiktok.com/@quoctwanz",
+      "icon": "tiktok"
+    },
+    {
+      "label": "Email",
+      "handle": "dinhquoctuan43@gmail.com",
+      "url": "mailto:dinhquoctuan43@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
